@@ -33,21 +33,16 @@ def user_side():
         else:
             print("Order Item Not Available.")
 user_side()
-
-
 bill = 0
-amount =0
+amount = 0
 price = 0
-
 for item, quantity in order_item.items():
     print(f"Order item = {item} , quantity = {quantity}")
     price = menu[item]
     amount= price * quantity
     print("Amount =",amount)
     bill = bill + amount
-
 print("-----------------------------")
-
 print("Final Bill = ", bill)
 
 
